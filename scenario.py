@@ -1,1 +1,1 @@
-print('initial commit for Labyrinth INFO')
+print('initial commit for Labyrinth INFO.')
