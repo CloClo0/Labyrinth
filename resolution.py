@@ -7,6 +7,7 @@ from generation import Maze
 
 class Tree(Node):
     def __init__(self, sons: list[Node]) :
+        super().__init__()
         self.sons = sons
     
     def add_son(self, son):
