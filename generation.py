@@ -138,7 +138,7 @@ class Maze:
             return True               # outer border
         return not self._connected(self[a], self[b])
 
-    def render(self) -> str:
+    def render(self, square_size: int = 3) -> str:
         # key: (up, down, left, right)
         chars = {
             (0,0,0,0): ' ',
@@ -160,11 +160,11 @@ class Maze:
 
                 border += chars[up, down, left, right]
                 if x < self.length:
-                    border += '───' if right else '   '
+                    border += '─'*square_size if right else ' '*square_size
                 if y < self.height:
                     row += '│' if down else ' '
                     if x < self.length:
-                        row += '   '  # inside of the square
+                        row += ' '*square_size  # inside of the square
             lines.append(border)
             if y < self.height:
                 lines.append(row)
