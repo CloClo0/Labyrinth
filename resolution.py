@@ -1,5 +1,5 @@
 # Codé par Kilian
-rom graphe import Node
+from graphe import Node
 from random import choice
 from generation import Maze
 
@@ -7,7 +7,6 @@ from generation import Maze
 
 class Tree(Node):
     def __init__(self, sons: list[Node]) :
-        
         self.sons = sons
     
     def add_son(self, son):
