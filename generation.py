@@ -75,7 +75,7 @@ class Maze:
         """
         return random.choice([square for square in self if square.degree == 0])
 
-    def generate(self, do_print: bool=None):
+    def generate(self, do_print: bool=False):
         """
         Génère un labyrinthe, le point de départ et d'arrivé est défini dans la résolution du labyrinthe
         Fonctionnement de l'algorithme :
@@ -85,7 +85,6 @@ class Maze:
         si une liaison est créé, on rajoute le noeud à ceux à explorer
         On arrête quand tous les noeuds été exploré
         """
-        do_print = do_print or True
         # Generate sub graphs
         unexplored_nodes = list(self)
         to_explore = set()
