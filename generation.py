@@ -39,7 +39,15 @@ class Maze:
         adjacents = tuple(self[x + dx, y + dy] for dx, dy in directions if 0<=x+dx<self.WIDTH and 0<=y+dy<self.HEIGHT)
 
         return adjacents
-
+    @property
+    def sides(self):
+        edges=[]
+        for line in self.maze:
+            for node in line:
+                x, y = node.coordinates
+                if x == 0 or x == self.width - 1 or y == 0 or y == self.lenght - 1:
+                    edges.append(node)
+        return edges
     def adjacent_isole(self, coordinates: tuple[int, ...]):
         """
         Trouve les cases adjacentes sans chemin déjà existant (noeud sans aretes)
