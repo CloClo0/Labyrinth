@@ -124,6 +124,9 @@ class Maze:
 
         return self
 
+    def solve(self):
+        pass
+
     def _connected(self, a, b):
         return b in a.neighbors
 
