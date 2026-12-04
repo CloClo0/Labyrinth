@@ -124,7 +124,11 @@ class Maze:
 
         return self
 
-    def solve(self):
+    def solve(self) -> list[Node]:
+        """
+        Solutionne le labyrinthe en ajoutant l'entrée et la sortie
+        :return: la liste des noeuds donnant solution
+        """
         pass
 
     def _connected(self, a, b):
@@ -174,4 +178,7 @@ class Maze:
         return '\n'.join(lines)
 
     def show(self):
+        """
+        affiche le labyrinthe dans la console
+        """
         print(self.render())
