@@ -1,7 +1,7 @@
 # Codé par Clovis
-from typing import Generator
 import random
-from graphe import Node
+from typing import Generator
+from graph import Node
 
 
 class Maze:

@@ -1,5 +1,6 @@
-from maze import Maze
+from __future__ import annotations
 from random import choice
+import maze
 
 
 # coded by Clovis
@@ -37,7 +38,7 @@ class Tree(Node):
         self.sons += son
 
 
-def building(node_list: Maze):
+def building(node_list: maze.Maze):
     start = choice(node_list.sides)
     return treeing(start)
 

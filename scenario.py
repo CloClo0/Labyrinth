@@ -1,5 +1,5 @@
 import argparse
-from generation import Maze
+from maze import Maze
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(prog="maze", description="CLI tool for the Maze")
